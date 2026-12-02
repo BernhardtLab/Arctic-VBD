@@ -54,9 +54,9 @@ The [data-processed/](https://github.com/BernhardtLab/Arctic-VBD/tree/main/data/
 
 -   It also contains a folder per trait and [suitability/](https://github.com/BernhardtLab/Arctic-VBD/tree/main/data/processed-data/suitability), each containing:
 
-  - **params.fullpost.csv**: Full posterior distributions of the TPC parameters (T0, Tm, q) and thermal breadth (Tbreadth); 12,000 rows (MCMC iterations).
-  - **params.summary.csv**: Summary statistics of the TPC parameters.
-  - **prediction.summary.csv**: Posterior summary of the TPC predictions.
+  -   **params.fullpost.csv**: Full posterior distributions of the TPC parameters (T0, Tm, q) and thermal breadth (Tbreadth); 12,000 rows (MCMC iterations).
+  -   **params.summary.csv**: Summary statistics of the TPC parameters.
+  -   **prediction.summary.csv**: Posterior summary of the TPC predictions.
 
 
 ## Archive
